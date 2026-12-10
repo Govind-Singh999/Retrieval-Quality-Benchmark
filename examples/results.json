@@ -1,0 +1,42 @@
+{
+  "k": 2,
+  "cases": 3,
+  "answerable_cases": 2,
+  "unanswerable_cases": 1,
+  "macro": {
+    "precision_at_k": 0.75,
+    "recall_at_k": 0.75,
+    "reciprocal_rank_at_k": 0.75,
+    "ndcg_at_k": 0.6934264036172708,
+    "unanswerable_abstention_rate": 1.0
+  },
+  "per_query": [
+    {
+      "query_id": "q-perfect",
+      "answerable": true,
+      "precision_at_k": 1.0,
+      "recall_at_k": 1.0,
+      "reciprocal_rank_at_k": 1.0,
+      "ndcg_at_k": 1.0,
+      "abstained": false
+    },
+    {
+      "query_id": "q-partial",
+      "answerable": true,
+      "precision_at_k": 0.5,
+      "recall_at_k": 0.5,
+      "reciprocal_rank_at_k": 0.5,
+      "ndcg_at_k": 0.38685280723454163,
+      "abstained": false
+    },
+    {
+      "query_id": "q-unanswerable",
+      "answerable": false,
+      "precision_at_k": null,
+      "recall_at_k": null,
+      "reciprocal_rank_at_k": null,
+      "ndcg_at_k": null,
+      "abstained": true
+    }
+  ]
+}

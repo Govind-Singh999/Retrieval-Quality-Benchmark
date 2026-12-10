@@ -1,0 +1,19 @@
+test_abstention (test_retrieval_eval.RetrievalTests.test_abstention) ... ok
+test_answerable_abstain (test_retrieval_eval.RetrievalTests.test_answerable_abstain) ... ok
+test_duplicate_query (test_retrieval_eval.RetrievalTests.test_duplicate_query) ... ok
+test_duplicate_rank (test_retrieval_eval.RetrievalTests.test_duplicate_rank) ... ok
+test_duplicate_relevant (test_retrieval_eval.RetrievalTests.test_duplicate_relevant) ... ok
+test_invalid_ids (test_retrieval_eval.RetrievalTests.test_invalid_ids) ... ok
+test_invalid_k (test_retrieval_eval.RetrievalTests.test_invalid_k) ... ok
+test_invalid_shape (test_retrieval_eval.RetrievalTests.test_invalid_shape) ... ok
+test_macro (test_retrieval_eval.RetrievalTests.test_macro) ... ok
+test_miss (test_retrieval_eval.RetrievalTests.test_miss) ... ok
+test_partial (test_retrieval_eval.RetrievalTests.test_partial) ... ok
+test_perfect (test_retrieval_eval.RetrievalTests.test_perfect) ... ok
+test_short_result (test_retrieval_eval.RetrievalTests.test_short_result) ... ok
+test_truncate (test_retrieval_eval.RetrievalTests.test_truncate) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.001s
+
+OK
